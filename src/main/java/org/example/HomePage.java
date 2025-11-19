@@ -39,26 +39,28 @@ public class HomePage {
     public void clickArrow1() {
 
         // Поиск и клик по первому вопросу
-        WebElement element = wait.until(ExpectedConditions.elementToBeClickable(Locators.ARROW_1));
+        WebElement element = wait.until(ExpectedConditions.elementToBeClickable(Locators.arrow_1));
         ((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView(true);", element);
         element.click();
     }
+
     public void clickArrow2() {
 
         // Поиск и клик по первому вопросу
-        WebElement element = wait.until(ExpectedConditions.elementToBeClickable(Locators.ARROW_2));
+        WebElement element = wait.until(ExpectedConditions.elementToBeClickable(Locators.arrow_2));
         ((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView(true);", element);
         element.click();
     }
 
     public String getAnswerText1() {
         // Получаем текст ответа
-        WebElement answer = wait.until(ExpectedConditions.visibilityOfElementLocated(Locators.ANSWER_1));
+        WebElement answer = wait.until(ExpectedConditions.visibilityOfElementLocated(Locators.answer_1));
         return answer.getText();
     }
+
     public String getAnswerText2() {
         // Получаем текст ответа
-        WebElement answer = wait.until(ExpectedConditions.visibilityOfElementLocated(Locators.ANSWER_2));
+        WebElement answer = wait.until(ExpectedConditions.visibilityOfElementLocated(Locators.answer_2));
         return answer.getText();
     }
 }
